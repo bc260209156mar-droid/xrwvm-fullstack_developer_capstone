@@ -11,13 +11,13 @@ class CarModelInline(admin.StackedInline):
 
 # CarModelAdmin class
 class CarModelAdmin(admin.ModelAdmin):
-    list_display = ['name', 'car_make', 'type', 'year', 'dealer_id']
+    list_display = ["name", "car_make", "type", "year", "dealer_id"]
 
 
 # CarMakeAdmin class with CarModelInline
 class CarMakeAdmin(admin.ModelAdmin):
     inlines = [CarModelInline]
-    list_display = ['name', 'description']
+    list_display = ["name", "description"]
 
 
 # Register models here
